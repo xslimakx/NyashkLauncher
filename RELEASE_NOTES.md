@@ -1,15 +1,15 @@
 # Nyashk Launcher v1.1.4
 
-- SyntiTyzer оновлюється з нового репозиторію `xslimakx/SyntiTyzer` (колишній NyashkSynth).
+- SyntiTyzer is now updated from the new repository `xslimakx/SyntiTyzer` (formerly NyashkSynth).
 
 # Nyashk Launcher v1.1.3
 
-- NyashkSynth тепер називається **SyntiTyzer**: новий бандл `SyntiTyzer.vst3`, нові фото й опис (зокрема теми з картинками). Якщо в тебе стоїть старий `NyashkSynth.vst3`, лаунчер показує оновлення і при встановленні прибирає старий бандл, щоб у DAW не було двох копій одного плагіна. Старі проєкти відкриваються з SyntiTyzer.
+- NyashkSynth is now called **SyntiTyzer**: a new `SyntiTyzer.vst3` bundle, new photos and description (including the themes with pictures). If you have the old `NyashkSynth.vst3` installed, the launcher shows an update and removes the old bundle when installing, so the DAW does not end up with two copies of the same plugin. Old projects open with SyntiTyzer.
 
 # Nyashk Launcher v1.1.2
 
-- Нові фото й описи для Opto, Pre, Air і Channel (сучасний аналоговий дизайн).
-- Оновлений скриншот лаунчера в README.
+- New photos and descriptions for Opto, Pre, Air and Channel (modern analog design).
+- Updated launcher screenshot in the README.
 
 # Nyashk Launcher v1.1.1
 
