@@ -399,6 +399,37 @@
       ]
     },
     {
+      "id": "doubler",
+      "name": "Doubler",
+      "repo": "xslimakx/Doubler",
+      "bundle": "Doubler.vst3",
+      "category": "effect",
+      "tagline": "Four-voice vocal doubler",
+      "description": "Turns one take into a double-tracked one: up to four voices, each with its own delay, detune, gain and pan, plus slow random drift so they sound like separate performances.",
+      "tags": [
+        "VST3",
+        "Vocals",
+        "Doubler",
+        "Stereo",
+        "Pitch"
+      ],
+      "long": "Doubler makes up to four extra voices from the original. Each voice has gain, pan, delay up to 100 ms, feedback, an octave-down switch, detune of plus or minus 100 cents and pitch modulation. Drag the voices on the GAIN / PAN fan and the DELAY / DETUNE graph, shape them with the voice-only EQ, and keep the original in time with ALIGN. The pitch shifter splices on matched waveforms, so the voices stay clean with no comb filtering.",
+      "features": [
+        "GAIN / PAN fan and DELAY / DETUNE graph with draggable voices",
+        "Per voice: gain, pan, delay, feedback, octaver, detune, mod depth and rate",
+        "Direct signal with its own gain and pan, ALIGN with latency reporting",
+        "Voice EQ (low and high shelves), feedback high-pass, RANGE 20 / 80 Hz",
+        "HUMANIZE drift in pitch and timing, MOD RESET, INPUT L+R or L / R",
+        "OUTPUT trim with peak meters, peak counters and CLIP light"
+      ],
+      "shots": [
+        {
+          "caption": "Doubler",
+          "url": "assets/doubler_1.jpg"
+        }
+      ]
+    },
+    {
       "id": "limit",
       "name": "NyashkLimit",
       "repo": "xslimakx/NyashkLimit",
