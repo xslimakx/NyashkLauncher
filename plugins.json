@@ -368,6 +368,37 @@
       ]
     },
     {
+      "id": "voxrider",
+      "name": "VoxRider",
+      "repo": "xslimakx/VoxRider",
+      "bundle": "VoxRider.vst3",
+      "category": "effect",
+      "tagline": "Automatic vocal level rider",
+      "description": "Rides the vocal word by word to the level you set, like an engineer on the fader, without compressing it. Follows the music on the side chain and writes its moves to your DAW's automation.",
+      "tags": [
+        "VST3",
+        "Vocals",
+        "Dynamics",
+        "Automation",
+        "Sidechain"
+      ],
+      "long": "VoxRider moves one gain, the Rider fader, so every word sits at the Target level: soft words come up, loud ones go down, breaths and sibilants stay where they are. It is not a compressor, so the voice keeps its natural dynamics inside each word. Route the instrumental bus to the Music side-chain input and the vocal follows the song: a louder chorus lifts it, a quiet verse lowers it. Press WRITE to put the rides on your DAW's automation lane, then READ to edit them by hand.",
+      "features": [
+        "TARGET screen over the vocal level meter: drag it to where the vocal should sit",
+        "VOCAL SENSITIVITY with a RIDE / IDLE / BREATH display, ATTACK Slow / Fast",
+        "RANGE min / max brackets and IDLE arrow on the Rider fader, with a graph of the last seconds of riding",
+        "MUSIC SENSITIVITY: the vocal follows the music on the side chain",
+        "Automation OFF / WRITE / READ; grab the fader to ride by hand",
+        "Breath control, LOOK-AHEAD 0 to 20 ms, OUTPUT trim with peak meter and CLIP light"
+      ],
+      "shots": [
+        {
+          "caption": "VoxRider",
+          "url": "assets/voxrider_1.jpg"
+        }
+      ]
+    },
+    {
       "id": "limit",
       "name": "NyashkLimit",
       "repo": "xslimakx/NyashkLimit",
