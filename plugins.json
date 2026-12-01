@@ -520,6 +520,37 @@
           "url": "assets/wavecube_6.jpg"
         }
       ]
+    },
+    {
+      "id": "resosilk",
+      "name": "ResoSilk",
+      "repo": "xslimakx/ResoSilk",
+      "bundle": "ResoSilk.vst3",
+      "category": "effect",
+      "tagline": "Dynamic resonance suppressor",
+      "description": "Finds harsh resonances while the track plays and cuts them with hundreds of moving notches: harsh mids, whistling esses, ringing drums, boomy notes. The rest of the sound is left alone.",
+      "tags": [
+        "VST3",
+        "EQ",
+        "Dynamics",
+        "Mixing",
+        "Sidechain"
+      ],
+      "long": "ResoSilk compares the spectrum with its own smooth envelope many times a second and digs in only where a frequency sticks out, only as long as it does. Soft mode is transparent and keeps transients, Hard mode is stronger and level dependent. Depth, sharpness and selectivity decide how much, how narrow and what counts as a resonance; frequency-dependent attack and release set the speed. A band editor with low and high cuts and four bands steers where it works, with band listen and per-band stereo balance. Stereo L/R or M/S with link and balance, external side chain, mix, trim and delta.",
+      "features": [
+        "SOFT / HARD modes, DEPTH, SHARPNESS, SELECTIVITY",
+        "Frequency-dependent ATTACK and RELEASE",
+        "Band editor: low / high cut and four bands (peak, shelves, band shelf, band reject, tilt) with band listen",
+        "Stereo L/R or M/S with LINK and BALANCE, external side chain",
+        "MIX, TRIM, DELTA, soft bypass",
+        "Quality Eco / High / Ultra, 1x-4x oversampling, offline quality, presets, A/B, undo / redo"
+      ],
+      "shots": [
+        {
+          "caption": "ResoSilk",
+          "url": "assets/resosilk_1.jpg"
+        }
+      ]
     }
   ]
 }
